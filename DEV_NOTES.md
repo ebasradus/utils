@@ -87,3 +87,8 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-02
 - Added type hints to helper functions
 - Updated CI cache strategy
+
+## 2026-12-02
+- Cross-checked behaviour against spec
+- Added basic retry logic for network requests
+- Resolved TODO items from previous session
