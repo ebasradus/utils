@@ -96,3 +96,8 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-16
 - Cleaned up old debug logs
 - Refactored module structure for clarity
+
+## 2026-12-16
+- Improved log message formatting
+- Added type hints to helper functions
+- Updated .gitignore to exclude build artifacts
