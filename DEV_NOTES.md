@@ -92,3 +92,7 @@ Personal development log — notes, findings, and ongoing work.
 - Cross-checked behaviour against spec
 - Added basic retry logic for network requests
 - Resolved TODO items from previous session
+
+## 2026-12-16
+- Cleaned up old debug logs
+- Refactored module structure for clarity
